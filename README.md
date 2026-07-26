@@ -18,4 +18,4 @@ It will print a friendly greeting to the console.
 
 ## Contributing
 
-This repo is a sandbox for learning how to branch, commit, and open a pull requst on GitHub.
+This repo is a sandbox for learning how to branch, commit, and open a pull request on GitHub.
